@@ -2,7 +2,7 @@
 
 An Imagineering-inspired real-time computer vision, machine learning, and procedural visual effects system that detects and tracks 21 3D hand landmarks, classifies expressive hand gestures with low-latency ML models, and anchors responsive augmented-reality visual effects directly to guest movement.
 
-> **Portfolio context:** Designed by Adrian Rodriguez as part of an Imagineering-inspired technical portfolio (alongside [LUMEN](https://github.com/J-Adrian-Rod/lumen) and [WAYFINDER](https://github.com/J-Adrian-Rod/wayfinder)) bridging computer vision, geometric feature engineering, supervised classification, temporal filtering, and real-time procedural graphics for controller-free interactive storytelling.
+> **Portfolio context:** Designed by Adrian Rodriguez as part of an Imagineering-inspired technical portfolio (alongside [LUMEN](../lumen) and [WAYFINDER](../wayfinder)) bridging computer vision, geometric feature engineering, supervised classification, temporal filtering, and real-time procedural graphics for controller-free interactive storytelling.
 
 ![EMBER Core 4 Gesture VFX Reel](docs/ember_vfx_reel.gif)
 
@@ -75,8 +75,8 @@ Every model is evaluated on the same stratified train/test split using accuracy,
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/J-Adrian-Rod/ember.git
-cd ember
+git clone https://github.com/J-Adrian-Rod/portfolio.git
+cd portfolio/creative_coding/ember
 python3 -m venv .venv
 source .venv/bin/activate   # On Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
